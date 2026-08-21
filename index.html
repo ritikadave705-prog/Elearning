@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .navbar-brand {
+            color: #06BBCC;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        .carousel-item {
+            position: relative;
+        }
+
+        .carousel-item img {
+            height: 100vh;
+            object-fit: cover;
+            filter: brightness(50%);
+        }
+
+        .carousel-caption {
+            top: 50%;
+            transform: translateY(-50%);
+            bottom: auto;
+            text-align: left;
+            left: 8%;
+            right: 40%;
+        }
+
+        .carousel-caption h1 {
+            font-size: 70px;
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 60px;
+            height: 60px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: 1px solid white;
+            opacity: 1;
+        }
+
+        .carousel-control-prev {
+            left: auto;
+            right: 80px;
+        }
+
+        .carousel-control-next {
+            right: 10px;
+        }
+
+        .booking img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .category-text {
+            position: absolute;
+            bottom: 2px;
+            right: 1px;
+            background: #fff;
+            padding: 10px 20px;
+            text-align: center;
+            transition: 0.4s;
+
+        }
+
+        .category-item img {
+            width: 100%;
+            transition: transform 2s ease;
+        }
+
+        .category-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .category-item {
+            position: relative;
+            overflow: hidden;
+
+        }
+
+        .right-img img {
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .team-item {
+            box-shadow: 0 0 45px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .team-item img {
+            transition: 0.5s;
+        }
+
+        .team-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .social-icons {
+            position: absolute;
+            bottom: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: 0.5s;
+            display: flex;
+        }
+
+        .team-item:hover .social-icons {
+            bottom: 20px;
+        }
+
+        .social-icons a {
+            width: 45px;
+            height: 45px;
+            background-color: #06BBCC;
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            margin: 0 2px;
+            font-size: 18px;
+            justify-content: center;
+        }
+
+        .footer {
+            background-color: black;
+            color: white;
+        }
+
+        .social-icon a {
+            color: white;
+            border: 1px solid white;
+            width: 40px;
+            border-radius: 50%;
+        }
+
+        .gallery img {
+            width: 30%;
+            height: 50px;
+            gap: 8px;
+            object-fit: cover;
+        }
+
+        .label button {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><i class="fa-solid fa-book"
+                    style="color: rgb(7, 198, 185);"></i>eLEARNING</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="Home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Aboutus.html">Aboutus</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Courses.html">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="instructor.html">instructor</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="Footer.html">Contact</a>
+                    </li>
+                </ul>
+                <a href="#" class="btn btn-info ms-lg-3">Join Now</a>
+            </div>
+        </div>
+    </nav>
+    <!--Carousel-->
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+
+                <img src="carousel-1.jpg" class="d-block w-100" alt="">
+
+                <div class="carousel-caption text-start">
+                    <h5 class="text-info">BEST ONLINE COURSES</h5>
+
+                    <h1 class="display-2 fw-bold">
+                        The Best Online Learning Platform
+                    </h1>
+
+                    <p>
+                        Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no.
+                    </p>
+
+                    <button class="btn btn-info text-white px-4 py-3">
+                        Read More
+                    </button>
+
+                    <button class="btn btn-light px-4 py-3">
+                        Join Now
+                    </button>
+                </div>
+
+            </div>
+            <div class="carousel-item active">
+
+                <img src="carousel-2.jpg" class="d-block w-100" alt="">
+
+                <div class="carousel-caption text-start">
+                    <h5 class="text-info">BEST ONLINE COURSES</h5>
+
+                    <h1 class="display-2 fw-bold">
+                        The Best Online Learning Platform
+                    </h1>
+
+                    <p>
+                        Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no.
+                    </p>
+
+                    <button class="btn btn-info text-white px-4 py-3">
+                        Read More
+                    </button>
+
+                    <button class="btn btn-light px-4 py-3">
+                        Join Now
+                    </button>
+                </div>
+
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <br> <br>
+
+
+        <!---Aboutus Section-->
+        <div class="container-fluid">
+            <div class="row ">
+                <div class="col-lg-6">
+                    <div class="booking">
+                        <img src="about (1).jpg" class="img-circle" alt="">
+                    </div>
+
+                </div>
+                <div class="col-lg-6">
+                    <h5 class="text-info fw-bold">ABOUT US</h5>
+                    <h1>Welcome to eLEARNING</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta iure et perferendis deserunt,
+                        assumenda </p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis dignissimos id excepturi magnam ab
+                        ratione! Ipsum necessitatibus doloremque, mollitia at sapiente eaque beatae. Officiis </p>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <p><i class="fa-solid fa-arrow-right" style="color: rgb(9, 195, 232);"></i> Skilled
+                                Instructor
+                            </p>
+                            <p><i class="fa-solid fa-arrow-right" style="color: rgb(9, 195, 232);   "></i> International
+                                Certificate </p>
+                            <p><i class="fa-solid fa-arrow-right" style="color: rgb(9, 195, 232);"></i> Online Classes
+                            </p>
+
+                        </div>
+                        <div class="col-md-6">
+                            <p><i class="fa-solid fa-arrow-right" style="color: rgb(9, 195, 232);"></i> Online Classes
+                            </p>
+                            <p><i class="fa-solid fa-arrow-right" style="color: rgb(9, 195, 232);   "></i> Skilled
+                                Instructor </p>
+                            <p><i class="fa-solid fa-arrow-right" style="color: rgb(9, 195, 232);"></i> International
+                                Certificate </p>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-info text-white px-5 py-3">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <!---Course Section-->
+    <div class="container py-5">
+
+        <div class="text-center mb-5">
+            <h4 class="text-info">CATEGORIES</h4>
+            <h2>Courses Categories</h2>
+        </div>
+
+        <div class="row g-3">
+
+            <!-- Left Side -->
+            <div class="col-lg-7">
+
+                <!-- Upper Big Image -->
+                <div class="category-item mb-3">
+                    <img src="cat-1.jpg" class="img-fluid" alt="">
+
+                    <div class="category-text">
+                        <h4>Web Design</h4>
+                        <p style="color: rgb(13, 219, 242);">49 Courses</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Two Images -->
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <div class="category-item">
+                            <img src="cat-2.jpg" class="img-fluid" alt="">
+
+                            <div class="category-text">
+                                <h4>Graphic Design</h4>
+                                <p style="color: rgb(13, 219, 242);">49 Courses</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="category-item">
+                            <img src="cat-3.jpg" class="img-fluid" alt="">
+
+                            <div class="category-text">
+                                <h4>Video Editing</h4>
+                                <p style="color: rgb(13, 219, 242);">49 Courses</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side Big Image -->
+            <div class="col-lg-5">
+                <div class="category-item right-img h-100">
+                    <img src="cat-4.jpg" class="img-fluid h-100" alt="">
+
+                    <div class="category-text">
+                        <h4>Online Marketing</h4>
+                        <p style="color: rgb(13, 219, 242);">49 Courses</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--Courses Cards-->
+    <div class="container">
+        <div class="text-center mb-5">
+            <h4 class="text-info">COURSES</h4>
+            <h2>Popular Courses</h2>
+        </div>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card ">
+                    <div class="position-relative">
+                        <img src="course-1.jpg" class="card-img-top">
+                        <div style="position:absolute; bottom: 10px ; left: 42%; transform:translateX(-50%);">
+                            <a class="btn btn-info text-white rounded-pill">Read More</a>
+                            <a href="#" class="btn btn-info text-white rounded-pill">Join Now</a>
+                        </div>
+                    </div>
+
+
+                    <div class="card-body text-center">
+                        <h2> $149.00</h2>
+                        <p><i class="fa-solid fa-star" style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> (123)</p>
+                        <h4>Web Design & Development Course for Beginners</h4>
+                        <hr>
+                        <div class="d-flex justify-content-between text-center">
+                            <div class="border-end pe-2">
+                                <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> John
+                                    Doe</span>
+                            </div>
+                            <div class="border-end px-2">
+                                <span><i class="fa-solid fa-clock" style="color: rgb(9, 232, 217);"></i> 1.49 Hrs</span>
+                            </div>
+
+                            <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> 30 Students</span>
+
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+            <!---card 2-->
+            <div class="col-md-4">
+                <div class="card ">
+                    <div class="position-relative">
+                        <img src="course-2.jpg" class="card-img-top">
+                        <div style="position:absolute; bottom: 10px ; left: 42%; transform:translateX(-50%);">
+                            <a class="btn btn-info text-white rounded-pill">Read More</a>
+                            <a href="#" class="btn btn-info text-white rounded-pill">Join Now</a>
+                        </div>
+                    </div>
+
+
+                    <div class="card-body text-center">
+                        <h2> $149.00</h2>
+                        <p><i class="fa-solid fa-star" style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> (123)</p>
+                        <h4>Web Design & Development Course for Beginners</h4>
+                        <hr>
+                        <div class="d-flex justify-content-between text-center">
+                            <div class="border-end pe-2">
+                                <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> John
+                                    Doe</span>
+                            </div>
+                            <div class="border-end px-2">
+                                <span><i class="fa-solid fa-clock" style="color: rgb(9, 232, 217);"></i> 1.49 Hrs</span>
+                            </div>
+
+                            <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> 30 Students</span>
+
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+            <!---card 3-->
+            <div class="col-md-4">
+                <div class="card ">
+                    <div class="position-relative">
+                        <img src="course-3.jpg" class="card-img-top">
+                        <div style="position:absolute; bottom: 10px ; left: 42%; transform:translateX(-50%);">
+                            <a class="btn btn-info text-white rounded-pill">Read More</a>
+                            <a href="#" class="btn btn-info text-white rounded-pill">Join Now</a>
+                        </div>
+                    </div>
+
+
+                    <div class="card-body text-center">
+                        <h2> $149.00</h2>
+                        <p><i class="fa-solid fa-star" style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> (123)</p>
+                        <h4>Web Design & Development Course for Beginners</h4>
+                        <hr>
+                        <div class="d-flex justify-content-between text-center">
+                            <div class="border-end pe-2">
+                                <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> John
+                                    Doe</span>
+                            </div>
+                            <div class="border-end px-2">
+                                <span><i class="fa-solid fa-clock" style="color: rgb(9, 232, 217);"></i> 1.49 Hrs</span>
+                            </div>
+
+                            <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> 30 Students</span>
+
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <br>
+    <!--Instructor Section-->
+    <div class="container">
+        <div class="text-center mb-5">
+            <h4 class="text-info">INSTRUCTORS</h4>
+            <h2>Expert Instructor</h2>
+        </div>
+        <div class="row">
+            <div class="col-lg-3 col-md-6">
+                <div class="team-item text-center">
+                    <div class="overflow-hidden position-relative">
+                        <img src="team-1.jpg" class="img-fluid w-100" alt="">
+                        <div class="social-icons">
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-twitter"></i> </a>
+                            <a href="#" class="btn btn-info text-white"> <i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-light">
+                        <h4>Instructor Name</h4>
+                        <p> Designation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="team-item text-center">
+                    <div class="overflow-hidden position-relative">
+                        <img src="team-2.jpg" class="img-fluid w-100" alt="">
+                        <div class="social-icons">
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-twitter"></i> </a>
+                            <a href="#" class="btn btn-info text-white"> <i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-light">
+                        <h4>Instructor Name</h4>
+                        <p> Designation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="team-item text-center">
+                    <div class="overflow-hidden position-relative">
+                        <img src="team-3.jpg" class="img-fluid w-100" alt="">
+                        <div class="social-icons">
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-twitter"></i> </a>
+                            <a href="#" class="btn btn-info text-white"> <i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-light">
+                        <h4>Instructor Name</h4>
+                        <p> Designation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="team-item text-center">
+                    <div class="overflow-hidden position-relative">
+                        <img src="team-4.jpg" class="img-fluid w-100" alt="">
+                        <div class="social-icons">
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-twitter"></i> </a>
+                            <a href="#" class="btn btn-info text-white"> <i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-light">
+                        <h4>Instructor Name</h4>
+                        <p> Designation</p>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <br>
+            <div class="col-lg-3 col-md-6">
+                <div class="team-item text-center">
+                    <div class="overflow-hidden position-relative">
+                        <img src="team-4.jpg" class="img-fluid w-100" alt="">
+                        <div class="social-icons">
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-twitter"></i> </a>
+                            <a href="#" class="btn btn-info text-white"> <i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-light">
+                        <h4>Instructor Name</h4>
+                        <p> Designation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="team-item text-center">
+                    <div class="overflow-hidden position-relative">
+                        <img src="team-3.jpg" class="img-fluid w-100" alt="">
+                        <div class="social-icons">
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-twitter"></i> </a>
+                            <a href="#" class="btn btn-info text-white"> <i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-light">
+                        <h4>Instructor Name</h4>
+                        <p> Designation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="team-item text-center">
+                    <div class="overflow-hidden position-relative">
+                        <img src="team-2.jpg" class="img-fluid w-100" alt="">
+                        <div class="social-icons">
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-twitter"></i> </a>
+                            <a href="#" class="btn btn-info text-white"> <i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-light">
+                        <h4>Instructor Name</h4>
+                        <p> Designation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="team-item text-center">
+                    <div class="overflow-hidden position-relative">
+                        <img src="team-1.jpg" class="img-fluid w-100" alt="">
+                        <div class="social-icons">
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="btn btn-info text-white"><i class="fa-brands fa-twitter"></i> </a>
+                            <a href="#" class="btn btn-info text-white"> <i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-light">
+                        <h4>Instructor Name</h4>
+                        <p> Designation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <!---Footer-->
+        <div class="footer">
+            <div class="container-fluid">
+                <div class="row text-md-left text-left">
+                    <!-- quick link-->
+                    <div class="col-lg-3 col-md-6">
+                        <h5> Quick Links</h5>
+
+                        <p> <i class="fa-solid fa-chevron-right"></i>About us</p>
+                        <p> <i class="fa-solid fa-chevron-right"></i>Contact us</p>
+                        <p> <i class="fa-solid fa-chevron-right"></i>Privacy Policy</p>
+                        <p> <i class="fa-solid fa-chevron-right"></i>Terms & Condition</p>
+                        <p> <i class="fa-solid fa-chevron-right"></i>FAQs & help</p>
+                    </div>
+                    <!--- Contact-->
+                    <div class=" col-lg-3 col-md-6">
+                        <h5>Get in Touch</h5>
+                        <p><i class="fa-solid fa-location-dot"></i><strong> Address</strong><br>123 Street,New York,USA
+                        </p>
+                        <p><i class="fa-solid fa-envelope"></i> <strong> Email</strong><br>info@example.com</p>
+                        <p><i class="fa-solid fa-phone"></i></i><strong> Phone</strong><br> +012 345 67890</p>
+                        <div class="social-icon">
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <!---Gallery-->
+                    <div class=" col-lg-3 col-md-6">
+                        <h5>Gallery</h5>
+                        <div class="gallery">
+                            <img src="course-1.jpg" alt="">
+                            <img src="course-2.jpg" alt="">
+                            <img src="course-3.jpg" alt="">
+                            <img src="course-2.jpg" alt="">
+                            <img src="course-3.jpg" alt="">
+                            <img src="course-1.jpg" alt="">
+                        </div>
+                    </div>
+                    <!--Newsletter-->
+                    <div class=" col-lg-3 col-md-6">
+                        <h5>Newsletter</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing </p>
+                        <div class="label">
+                            <input type="email" class="form-control" placeholder="Your email">
+                            <button class="btn btn-info text-white mt-2">Sign up</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+                crossorigin="anonymous"></script>
+</body>
+</html>

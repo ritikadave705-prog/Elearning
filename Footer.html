@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>footer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .footer {
+            background-color: black;
+            color: white;
+        }
+        .social-icon a{
+            color: white;
+            border: 1px solid white;
+            width: 40px;
+            border-radius: 50%;
+        }
+        .gallery img {
+            width: 30%;
+            height: 50px;
+            gap: 8px;
+            object-fit: cover;
+        }
+        .label button{
+            margin-top: 10px;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="footer">
+        <div class="container">
+            <div class="row text-md-left text-left">
+                <!-- quick link-->
+                <div class="col-lg-3 col-md-6">
+                    <h5> Quick Links</h5>
+
+                    <p> <i class="fa-solid fa-chevron-right"></i>About us</p>
+                    <p> <i class="fa-solid fa-chevron-right"></i>Contact us</p>
+                    <p> <i class="fa-solid fa-chevron-right"></i>Privacy Policy</p>
+                    <p> <i class="fa-solid fa-chevron-right"></i>Terms & Condition</p>
+                    <p> <i class="fa-solid fa-chevron-right"></i>FAQs & help</p>
+                </div>
+                <!--- Contact-->
+                <div class=" col-lg-3 col-md-6">
+                    <h5>Get in Touch</h5>
+                    <p><i class="fa-solid fa-location-dot"></i><strong> Address</strong><br>123 Street,New York,USA</p>
+                    <p><i class="fa-solid fa-envelope"></i> <strong> Email</strong><br>info@example.com</p>
+                    <p><i class="fa-solid fa-phone"></i></i><strong> Phone</strong><br> +012 345 67890</p>
+                    <div class="social-icon">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <!---Gallery-->
+                <div class=" col-lg-3 col-md-6">
+                    <h5>Gallery</h5>
+                    <div class="gallery">
+                        <img src="course-1.jpg" alt="">
+                        <img src="course-2.jpg" alt="">
+                        <img src="course-3.jpg" alt="">
+                        <img src="course-2.jpg" alt="">
+                        <img src="course-3.jpg" alt="">
+                        <img src="course-1.jpg" alt="">
+                    </div>
+                </div>
+                <!--Newsletter-->
+                <div class=" col-lg-3 col-md-6">
+                    <h5>Newsletter</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing </p>
+                    <div class="label">
+                        <input type="email" class="form-control" placeholder="Your email">
+                        <button class="btn btn-info text-white mt-2">Sign up</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+</html>

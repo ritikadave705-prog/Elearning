@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .category-text {
+            position: absolute;
+            bottom: 2px;
+            right: 1px;
+            background: #fff;
+            padding: 10px 20px;
+            text-align: center;
+            transition: 0.4s;
+
+        }
+
+        .category-item img {
+            width: 100%;
+            transition: transform 2s ease;
+        }
+
+        .category-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .category-item {
+            position: relative;
+            overflow: hidden;
+
+        }
+
+        .right-img img {
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+    </style>
+
+
+<body>
+
+
+    <div class="container py-5">
+
+        <div class="text-center mb-5">
+            <h4 class="text-info">CATEGORIES</h4>
+            <h2>Courses Categories</h2>
+        </div>
+
+        <div class="row g-3">
+
+            <!-- Left Side -->
+            <div class="col-lg-7">
+
+                <!-- Upper Big Image -->
+                <div class="category-item mb-3">
+                    <img src="cat-1.jpg" class="img-fluid" alt="">
+
+                    <div class="category-text">
+                        <h4>Web Design</h4>
+                        <p style="color: rgb(13, 219, 242);">49 Courses</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Two Images -->
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <div class="category-item">
+                            <img src="cat-2.jpg" class="img-fluid" alt="">
+
+                            <div class="category-text">
+                                <h4>Graphic Design</h4>
+                                <p style="color: rgb(13, 219, 242);">49 Courses</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="category-item">
+                            <img src="cat-3.jpg" class="img-fluid" alt="">
+
+                            <div class="category-text">
+                                <h4>Video Editing</h4>
+                                <p style="color: rgb(13, 219, 242);">49 Courses</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side Big Image -->
+            <div class="col-lg-5">
+                <div class="category-item right-img h-100">
+                    <img src="cat-4.jpg" class="img-fluid h-100" alt="">
+
+                    <div class="category-text">
+                        <h4>Online Marketing</h4>
+                        <p style="color: rgb(13, 219, 242);">49 Courses</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--Courses Cards-->
+    <div class="container">
+        <div class="text-center mb-5">
+            <h4 class="text-info">COURSES</h4>
+            <h2>Popular Courses</h2>
+        </div>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card ">
+                    <div class="position-relative">
+                        <img src="course-1.jpg" class="card-img-top">
+                        <div style="position:absolute; bottom: 10px ; left: 42%; transform:translateX(-50%);">
+                            <a class="btn btn-info text-white rounded-pill">Read More</a>
+                            <a href="#" class="btn btn-info text-white rounded-pill">Join Now</a>
+                        </div>
+                    </div>
+
+
+                    <div class="card-body text-center">
+                        <h2> $149.00</h2>
+                        <p><i class="fa-solid fa-star" style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> (123)</p>
+                        <h4>Web Design & Development Course for Beginners</h4>
+                        <hr>
+                        <div class="d-flex justify-content-between text-center">
+                            <div class="border-end pe-2">
+                                <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> John
+                                    Doe</span>
+                            </div>
+                            <div class="border-end px-2">
+                                <span><i class="fa-solid fa-clock" style="color: rgb(9, 232, 217);"></i> 1.49 Hrs</span>
+                            </div>
+
+                            <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> 30 Students</span>
+
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+<!---card 2-->
+            <div class="col-md-4">
+                <div class="card ">
+                    <div class="position-relative">
+                        <img src="course-2.jpg" class="card-img-top">
+                        <div style="position:absolute; bottom: 10px ; left: 42%; transform:translateX(-50%);">
+                            <a class="btn btn-info text-white rounded-pill">Read More</a>
+                            <a href="#" class="btn btn-info text-white rounded-pill">Join Now</a>
+                        </div>
+                    </div>
+
+
+                    <div class="card-body text-center">
+                        <h2> $149.00</h2>
+                        <p><i class="fa-solid fa-star" style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> (123)</p>
+                        <h4>Web Design & Development Course for Beginners</h4>
+                        <hr>
+                        <div class="d-flex justify-content-between text-center">
+                            <div class="border-end pe-2">
+                                <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> John
+                                    Doe</span>
+                            </div>
+                            <div class="border-end px-2">
+                                <span><i class="fa-solid fa-clock" style="color: rgb(9, 232, 217);"></i> 1.49 Hrs</span>
+                            </div>
+
+                            <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> 30 Students</span>
+
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+            <!---card 3-->
+<div class="col-md-4">
+                <div class="card ">
+                    <div class="position-relative">
+                        <img src="course-3.jpg" class="card-img-top">
+                        <div style="position:absolute; bottom: 10px ; left: 42%; transform:translateX(-50%);">
+                            <a class="btn btn-info text-white rounded-pill">Read More</a>
+                            <a href="#" class="btn btn-info text-white rounded-pill">Join Now</a>
+                        </div>
+                    </div>
+
+
+                    <div class="card-body text-center">
+                        <h2> $149.00</h2>
+                        <p><i class="fa-solid fa-star" style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(9, 232, 217);"></i> (123)</p>
+                        <h4>Web Design & Development Course for Beginners</h4>
+                        <hr>
+                        <div class="d-flex justify-content-between text-center">
+                            <div class="border-end pe-2">
+                                <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> John
+                                    Doe</span>
+                            </div>
+                            <div class="border-end px-2">
+                                <span><i class="fa-solid fa-clock" style="color: rgb(9, 232, 217);"></i> 1.49 Hrs</span>
+                            </div>
+
+                            <span><i class="fa-solid fa-person" style="color: rgb(9, 232, 217);"></i> 30 Students</span>
+
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+            
+            </div>
+        </div>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>

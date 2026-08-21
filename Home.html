@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <style>
+    .navbar-brand {
+      color: #06BBCC;
+      font-size: 35px;
+      font-weight: bold;
+    }
+
+    .carousel-item {
+      position: relative;
+    }
+
+    .carousel-item img {
+      height: 100vh;
+      object-fit: cover;
+      filter: brightness(50%);
+    }
+
+    .carousel-caption {
+      top: 50%;
+      transform: translateY(-50%);
+      bottom: auto;
+      text-align: left;
+      left: 8%;
+      right: 40%;
+    }
+
+    .carousel-caption h1 {
+      font-size: 70px;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+      width: 60px;
+      height: 60px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: 1px solid white;
+      opacity: 1;
+    }
+
+    .carousel-control-prev {
+      left: auto;
+      right: 80px;
+    }
+
+    .carousel-control-next {
+      right: 10px;
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><i class="fa-solid fa-book" style="color: rgb(7, 198, 185);"></i>eLEARNING</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="Home.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Aboutus.html">Aboutus</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Courses.html">Courses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="instructor.html">instructor</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="Footer.html">Contact</a>
+          </li>
+        </ul>
+        <a href="#" class="btn btn-info ms-lg-3">Join Now</a>
+      </div>
+    </div>
+  </nav>
+  <!--Carousel-->
+  <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+
+        <img src="carousel-1.jpg" class="d-block w-100" alt="">
+
+        <div class="carousel-caption text-start">
+          <h5 class="text-info">BEST ONLINE COURSES</h5>
+
+          <h1 class="display-2 fw-bold">
+            The Best Online Learning Platform
+          </h1>
+
+          <p>
+            Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no.
+          </p>
+
+          <button class="btn btn-info text-white px-4 py-3">
+            Read More
+          </button>
+
+          <button class="btn btn-light px-4 py-3">
+            Join Now
+          </button>
+        </div>
+
+      </div>
+      <div class="carousel-item active">
+
+        <img src="carousel-2.jpg" class="d-block w-100" alt="">
+
+        <div class="carousel-caption text-start">
+          <h5 class="text-info">BEST ONLINE COURSES</h5>
+
+          <h1 class="display-2 fw-bold">
+            The Best Online Learning Platform
+          </h1>
+
+          <p>
+            Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no.
+          </p>
+
+          <button class="btn btn-info text-white px-4 py-3">
+            Read More
+          </button>
+
+          <button class="btn btn-light px-4 py-3">
+            Join Now
+          </button>
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+</body>
+
+</html>
